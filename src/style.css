@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-orange-light: #fed7aa;
+  --color-orange: #f97316;
+  --color-orange-dark: #c2410c;
+
+  --bg: #ffffff;
+  --text: #1f2937;
+}
+
+.dark {
+  --bg: #0f172a;   /* slightly darker than body for contrast */
+  --text: #f8fafc;
+}
+
+/* small helper if you want to reuse brand color in plain CSS */
+.brand-accent { color: var(--orangevine); }
+
+
+/* optionally reduce image focus on small screens */
+@media (max-width: 640px) {
+  .hero-image-fade {
+    background-position: center;
+  }
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: theme('fontFamily.sans'); /* optional */
+}
+
+.btn-primary {
+  @apply px-6 py-3 bg-orange-500 text-white rounded-md shadow hover:bg-orange-600 transition;
+}
+
+/* Card style for features and products */
+.card {
+  @apply p-6 bg-white/90 dark:bg-gray-800/80 rounded-xl shadow-lg border border-black dark:border-white hover:shadow-2xl hover:scale-105 transition transform;
+}
+
+/* Testimonial card style */
+.testimonial-card {
+  @apply p-6 bg-white/90 dark:bg-gray-800/80 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700 hover:shadow-2xl hover:scale-105 transition transform text-center;
+}
+
+/* Testimonial images */
+.testimonial-img {
+  @apply w-32 h-32 rounded-full mb-4 shadow;
+}
+
+.box-card {
+  @apply p-6 border border-black rounded-lg shadow-sm bg-white dark:bg-gray-800 dark:border-white flex flex-col w-64;
+}
+
+.footer-bg {
+  background-color: #FFF4E6 !important; /* very light orange */
+}
+
+.subscription-card {
+  border: 2px solid #FFA500; /* subtle orange border */
+  background-color: transparent; /* no fill */
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  .subscription-card {
+    border: 2px solid #FFB84D; /* slightly lighter orange border for dark mode */
+    background-color: transparent;
+  }
+}

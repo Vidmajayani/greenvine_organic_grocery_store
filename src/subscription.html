@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Subscribe to GreenVine Market weekly produce boxes — fresh, organic fruits, vegetables, homemade goods, and mixed boxes from Sri Lanka.">
+  <title>GreenVine Market — Subscription Boxes</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body class="bg-[var(--bg)] text-[var(--text)] transition-colors duration-300">
+
+    <!-- Header -->
+    <header class="bg-white dark:bg-gray-900/80 backdrop-blur-sm shadow-sm relative z-10">
+      <div class="max-w-screen-xl mx-auto w-full px-4 sm:px-6 py-4 flex items-center justify-between">
+        
+        <!-- Left: Logo + Store Name -->
+        <div class="flex items-center space-x-2">
+          <a href="./home.html" class="flex items-center space-x-2">
+            <img src="/images/logo.png" alt="GreenVine Logo" class="h-10 w-auto">
+            <span class="text-lg font-heading font-bold text-orangevine whitespace-nowrap">
+              GreenVine Market
+            </span>
+          </a>
+        </div>
+
+        <!-- Center: Navigation (Desktop only) -->
+        <nav class="hidden md:flex gap-6 text-sm font-medium">
+          <a href="./home.html" class="hover:underline">Home</a>
+          <a href="./products.html" class="hover:underline">Products</a>
+          <a href="./subscription.html" class="hover:underline">Subscription</a>
+          <a href="./about.html" class="hover:underline">About</a>
+        </nav>
+
+        <!-- Right: Dark Toggle + Mobile Menu -->
+        <div class="flex items-center gap-3">
+          <!-- Mobile menu button (only visible on mobile) -->
+          <button id="mobileNavBtn" class="md:hidden p-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800" aria-label="Open menu">
+            ☰
+          </button>
+
+          <!-- Dark Mode toggle -->
+          <button id="darkModeToggle" class="px-3 py-1 rounded border border-gray-800 dark:border-white text-sm transition" aria-pressed="false">
+            Dark
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Nav (Dropdown) -->
+      <div id="mobileNav" class="md:hidden hidden border-t border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900/95">
+        <div class="px-6 py-3 flex flex-col gap-2">
+          <a href="./home.html" class="block py-2">Home</a>
+          <a href="./products.html" class="block py-2">Products</a>
+          <a href="./subscription.html" class="block py-2">Subscription</a>
+          <a href="./about.html" class="block py-2">About</a>
+        </div>
+      </div>
+    </header>
+
+  <!-- HERO -->
+  <section class="relative">
+    <img src="/images/subscription-hero.jpg" alt="Fresh produce subscription boxes Sri Lanka" class="w-full h-[65vh] object-cover">
+    <div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-center px-6">
+      <h1 class="text-4xl md:text-5xl font-extrabold text-white mb-4">Seasonal organic boxes</h1>
+      <p class="text-lg md:text-xl text-gray-200 max-w-3xl">
+        Enjoy weekly deliveries of seasonal fruits, vegetables, and homemade goods from trusted Sri Lankan farmers. Healthy, organic, and sustainable — straight from field to table.
+      </p>
+    </div>
+  </section>
+
+  <!-- INTRO CARDS -->
+  <section class="container mx-auto px-6 py-16">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 justify-items-center text-center">
+
+      <div class="p-6 border-2 border-orange-700 rounded-lg shadow-sm bg-white dark:bg-gray-800 text-gray-900 dark:text-gray-100 max-w-sm">
+        <h3 class="text-xl font-semibold mb-3">Carefully Curated Seasonal Produce</h3>
+        <p>We handpick the freshest fruits, vegetables, and homemade items from Sri Lankan farmers, ensuring high quality and variety every week.</p>
+      </div>
+
+      <div class="p-6 border-2 border-orange-700 rounded-lg shadow-sm bg-white dark:bg-gray-800 text-gray-900 dark:text-gray-100 max-w-sm">
+        <h3 class="text-xl font-semibold mb-3">Convenient & Flexible</h3>
+        <p>Manage your subscription online — skip, pause, or change your box anytime. We deliver islandwide with reliability.</p>
+      </div>
+
+      <div class="p-6 border-2 border-orange-700 rounded-lg shadow-sm bg-white dark:bg-gray-800 text-gray-900 dark:text-gray-100 max-w-sm">
+        <h3 class="text-xl font-semibold mb-3">Eco-Friendly & Sustainable</h3>
+        <p>We use minimal packaging and support local farmers, reducing waste and promoting sustainable practices for a healthier environment.</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- SUBSCRIPTION CATEGORIES -->
+  <main class="container mx-auto px-6 py-16 space-y-20">
+
+    <!-- Category 1: Fruits Only -->
+    <section>
+      <h2 class="text-3xl font-bold mb-8 text-center">Fruits Only</h2>
+      <div class="flex flex-wrap justify-center gap-12">
+
+        <div class="box-card">
+          <img src="/images/fruit-small.jpg" alt="Small Fruit Box" class="w-full h-48 object-cover mb-4 rounded">
+          <h3 class="text-xl font-semibold mb-2">Small Fruit Box</h3>
+          <p class="text-sm mb-3">
+            - Bananas (1kg)<br>
+            - Papaya (1kg)<br>
+            - Mangoes (2 pcs)<br>
+            - Pineapple (1 pc)<br>
+            - Guava (500g)<br>
+            - Oranges (500g)<br>
+            - Woodapple (1 pc)<br>
+            - Passionfruit (250g)<br><br>
+            Approx. 4kg — <span class="font-semibold">LKR 2500</span>
+          </p>
+          <button class="btn-primary mt-auto">Subscribe</button>
+        </div>
+
+        <div class="box-card">
+          <img src="/images/fruit-medium.jpg" alt="Medium Fruit Box" class="w-full h-48 object-cover mb-4 rounded">
+          <h3 class="text-xl font-semibold mb-2">Medium Fruit Box</h3>
+          <p class="text-sm mb-3">
+            - Bananas (1.5kg)<br>
+            - Mangoes (4 pcs)<br>
+            - Oranges (1kg)<br>
+            - Papaya (2kg)<br>
+            - Pineapple (1 pc)<br>
+            - Grapes (500g)<br>
+            - Watermelon (1 small)<br>
+            - Guava (1kg)<br>
+            - Passionfruit (500g)<br><br>
+            Approx. 6kg — <span class="font-semibold">LKR 4000</span>
+          </p>
+          <button class="btn-primary mt-auto">Subscribe</button>
+        </div>
+
+        <div class="box-card">
+          <img src="/images/fruit-large.png" alt="Large Fruit Box" class="w-48 h-40 object-contain mx-auto mb-4 rounded">
+          <h3 class="text-xl font-semibold mb-2">Large Fruit Box</h3>
+          <p class="text-sm mb-3">
+            - Bananas (2kg)<br>
+            - Mangoes (6 pcs)<br>
+            - Papaya (2.5kg)<br>
+            - Oranges (2kg)<br>
+            - Pineapple (2 pcs)<br>
+            - Grapes (1kg)<br>
+            - Apples (1kg)<br>
+            - Pears (1kg)<br>
+            - Watermelon (1 large)<br>
+            - Pomegranate (2 pcs)<br>
+            - Avocado (2 pcs)<br><br>
+            Approx. 9kg — <span class="font-semibold">LKR 5500</span>
+          </p>
+          <button class="btn-primary mt-auto">Subscribe</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Category 2: Vegetables Only -->
+    <section>
+      <h2 class="text-3xl font-bold mb-8 text-center">Vegetables Only</h2>
+      <div class="flex flex-wrap justify-center gap-12">
+
+        <div class="box-card">
+          <img src="/images/veg-small.jpeg" alt="Small Veg Box" class="w-full h-48 object-cover mb-4 rounded">
+          <h3 class="text-xl font-semibold mb-2">Small Veg Box</h3>
+          <p class="text-sm mb-3">
+            - Carrots (500g)<br>
+            - Beans (500g)<br>
+            - Pumpkin (1kg)<br>
+            - Cabbage (1 pc)<br>
+            - Spinach (200g)<br>
+            - Green Chilies (100g)<br>
+            - Leeks (250g)<br>
+            - Beetroot (250g)<br><br>
+            Approx. 3kg — <span class="font-semibold">LKR 2000</span>
+          </p>
+          <button class="btn-primary mt-auto">Subscribe</button>
+        </div>
+
+        <div class="box-card">
+          <img src="/images/veg-medium.jpg" alt="Medium Veg Box" class="w-full h-48 object-cover mb-4 rounded">
+          <h3 class="text-xl font-semibold mb-2">Medium Veg Box</h3>
+          <p class="text-sm mb-3">
+            - Carrots (1kg)<br>
+            - Beans (750g)<br>
+            - Pumpkin (1.5kg)<br>
+            - Cabbage (1 pc)<br>
+            - Spinach (500g)<br>
+            - Brinjal (500g)<br>
+            - Cucumbers (500g)<br>
+            - Radish (500g)<br>
+            - Drumsticks (250g)<br><br>
+            Approx. 5kg — <span class="font-semibold">LKR 3500</span>
+          </p>
+          <button class="btn-primary mt-auto">Subscribe</button>
+        </div>
+
+        <div class="box-card">
+          <img src="/images/veg-large.jpg" alt="Large Veg Box" class="w-full h-48 object-cover mb-4 rounded">
+          <h3 class="text-xl font-semibold mb-2">Large Veg Box</h3>
+          <p class="text-sm mb-3">
+            - Carrots (1.5kg)<br>
+            - Beans (1kg)<br>
+            - Pumpkin (2kg)<br>
+            - Cabbage (2 pcs)<br>
+            - Spinach (1kg)<br>
+            - Brinjal (1kg)<br>
+            - Onions (1kg)<br>
+            - Garlic (500g)<br>
+            - Tomatoes (1kg)<br>
+            - Capsicum (500g)<br>
+            - Potatoes (1.5kg)<br><br>
+            Approx. 8kg — <span class="font-semibold">LKR 5000</span>
+          </p>
+          <button class="btn-primary mt-auto">Subscribe</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Category 3: Homemade Only -->
+    <section>
+      <h2 class="text-3xl font-bold mb-8 text-center">Homemade Only</h2>
+      <div class="flex flex-wrap justify-center gap-12">
+
+        <div class="box-card">
+          <img src="/images/home-small.png" alt="Small Homemade Box" class="w-full h-48 object-cover mb-4 rounded">
+          <h3 class="text-xl font-semibold mb-2">Small Homemade Box</h3>
+          <p class="text-sm mb-3">
+            - Homemade Jam (200g)<br>
+            - Fresh Yogurt (500ml)<br>
+            - Pickles (200g)<br>
+            - Coconut Sambol Paste (100g)<br>
+            - Fresh Butter (100g)<br>
+            - Curd (200ml)<br><br>
+            <span class="font-semibold">LKR 2200</span>
+          </p>
+          <button class="btn-primary mt-auto">Subscribe</button>
+        </div>
+
+        <div class="box-card">
+          <img src="/images/home-medium.png" alt="Medium Homemade Box" class="w-full h-48 object-cover mb-4 rounded">
+          <h3 class="text-xl font-semibold mb-2">Medium Homemade Box</h3>
+          <p class="text-sm mb-3">
+            - Homemade Jam (350g)<br>
+            - Fresh Yogurt (1L)<br>
+            - Pickles (400g)<br>
+            - Coconut Sambol Paste (200g)<br>
+            - Fresh Butter (200g)<br>
+            - Cheese (200g)<br>
+            - Ghee (200ml)<br>
+            - Organic Honey (200ml)<br><br>
+            <span class="font-semibold">LKR 3800</span>
+          </p>
+          <button class="btn-primary mt-auto">Subscribe</button>
+        </div>
+
+        <div class="box-card">
+          <img src="/images/home-large.png" alt="Large Homemade Box" class="w-full h-48 object-cover mb-4 rounded">
+          <h3 class="text-xl font-semibold mb-2">Large Homemade Box</h3>
+          <p class="text-sm mb-3">
+            - Homemade Jam (500g)<br>
+            - Fresh Yogurt (1.5L)<br>
+            - Pickles (500g)<br>
+            - Coconut Sambol Paste (400g)<br>
+            - Papadam Pack (250g)<br>
+            - Cheese (300g)<br>
+            - Organic Honey (250ml)<br>
+            - Ghee (250ml)<br>
+            - Butter (300g)<br>
+            - Chutney (200g)<br><br>
+            <span class="font-semibold">LKR 5500</span>
+          </p>
+          <button class="btn-primary mt-auto">Subscribe</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Category 4: Fruits + Vegetables -->
+    <section>
+      <h2 class="text-3xl font-bold mb-8 text-center">Fruits + Vegetables</h2>
+      <div class="flex flex-wrap justify-center gap-12">
+
+        <div class="box-card">
+          <img src="/images/fruitveg-small.png" alt="Small Fruit + Veg Box" class="w-full h-48 object-cover mb-4 rounded">
+          <h3 class="text-xl font-semibold mb-2">Small Box</h3>
+          <p class="text-sm mb-3">
+            - Bananas (1kg)<br>
+            - Mango (1 pc)<br>
+            - Carrots (500g)<br>
+            - Beans (500g)<br>
+            - Cabbage (1 pc)<br>
+            - Spinach (200g)<br>
+            - Guava (250g)<br>
+            - Tomatoes (500g)<br><br>
+            Approx. 5kg — <span class="font-semibold">LKR 2800</span>
+          </p>
+          <button class="btn-primary mt-auto">Subscribe</button>
+        </div>
+
+        <div class="box-card">
+          <img src="/images/fruitveg-medium.jpg" alt="Medium Fruit + Veg Box" class="w-full h-48 object-cover mb-4 rounded">
+          <h3 class="text-xl font-semibold mb-2">Medium Box</h3>
+          <p class="text-sm mb-3">
+            - Bananas (1.5kg)<br>
+            - Mango (2 pcs)<br>
+            - Carrots (1kg)<br>
+            - Beans (750g)<br>
+            - Cabbage (1 pc)<br>
+            - Pumpkin (1kg)<br>
+            - Oranges (1kg)<br>
+            - Papaya (1kg)<br>
+            - Cucumbers (500g)<br><br>
+            Approx. 7kg — <span class="font-semibold">LKR 4200</span>
+          </p>
+          <button class="btn-primary mt-auto">Subscribe</button>
+        </div>
+
+        <div class="box-card">
+          <img src="/images/fruitveg-large.jpg" alt="Large Fruit + Veg Box" class="w-full h-48 object-cover mb-4 rounded">
+          <h3 class="text-xl font-semibold mb-2">Large Box</h3>
+          <p class="text-sm mb-3">
+            - Bananas (2kg)<br>
+            - Mango (4 pcs)<br>
+            - Carrots (1.5kg)<br>
+            - Beans (1kg)<br>
+            - Pumpkin (1.5kg)<br>
+            - Cabbage (2 pcs)<br>
+            - Papaya (1.5kg)<br>
+            - Grapes (500g)<br>
+            - Oranges (1kg)<br>
+            - Tomatoes (1kg)<br><br>
+            Approx. 10kg — <span class="font-semibold">LKR 6000</span>
+          </p>
+          <button class="btn-primary mt-auto">Subscribe</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Category 5: Mixed Box -->
+    <section>
+      <h2 class="text-3xl font-bold mb-8 text-center">Mixed Box</h2>
+      <div class="flex flex-wrap justify-center gap-12">
+
+        <div class="box-card">
+          <img src="/images/mix-small.png" alt="Small Mixed Box" class="w-full h-48 object-cover mb-4 rounded">
+          <h3 class="text-xl font-semibold mb-2">Small Mixed Box</h3>
+          <p class="text-sm mb-3">
+            - Bananas (500g)<br>
+            - Carrots (500g)<br>
+            - Beans (250g)<br>
+            - Homemade Jam (200g)<br>
+            - Cucumber (250g)<br>
+            - Fresh Yogurt (250ml)<br>
+            - Papaya (500g)<br><br>
+            Approx. 3kg — <span class="font-semibold">LKR 2200</span>
+          </p>
+          <button class="btn-primary mt-auto">Subscribe</button>
+        </div>
+
+        <div class="box-card">
+          <img src="/images/mix-medium.png" alt="Medium Mixed Box" class="w-full h-48 object-cover mb-4 rounded">
+          <h3 class="text-xl font-semibold mb-2">Medium Mixed Box</h3>
+          <p class="text-sm mb-3">
+            - Bananas (1kg)<br>
+            - Mango (1 pc)<br>
+            - Carrots (750g)<br>
+            - Beans (500g)<br>
+            - Homemade Pickles (200g)<br>
+            - Cucumber (500g)<br>
+            - Fresh Yogurt (500ml)<br>
+            - Pineapple (1 pc)<br>
+            - Spinach (250g)<br><br>
+            Approx. 5kg — <span class="font-semibold">LKR 3500</span>
+          </p>
+          <button class="btn-primary mt-auto">Subscribe</button>
+        </div>
+
+        <div class="box-card">
+          <img src="/images/mix-large.png" alt="Large Mixed Box" class="w-full h-48 object-cover mb-4 rounded">
+          <h3 class="text-xl font-semibold mb-2">Large Mixed Box</h3>
+          <p class="text-sm mb-3">
+            - Bananas (1.5kg)<br>
+            - Mangoes (2 pcs)<br>
+            - Carrots (1kg)<br>
+            - Beans (750g)<br>
+            - Homemade Pickles (300g)<br>
+            - Yogurt (500ml)<br>
+            - Pineapple (1 pc)<br>
+            - Spinach (500g)<br>
+            - Tomatoes (1kg)<br>
+            - Oranges (1kg)<br><br>
+            Approx. 8kg — <span class="font-semibold">LKR 5200</span>
+          </p>
+          <button class="btn-primary mt-auto">Subscribe</button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+    <!-- SUBSCRIPTION FORM -->
+    <section class="container mx-auto px-4 py-12">
+      <h2 class="text-2xl sm:text-3xl font-bold mb-6 text-center">Subscribe Now</h2>
+      <form id="subscriptionForm" class="w-full max-w-lg mx-auto bg-white dark:bg-gray-800 p-6 sm:p-8 rounded-lg shadow space-y-4">
+
+        <div>
+          <label class="block mb-1 font-medium">Name</label>
+          <input type="text" class="w-full border rounded px-3 py-2 text-gray-900 dark:text-gray-100 bg-white dark:bg-gray-700 placeholder-gray-500 dark:placeholder-gray-400" placeholder="Your Name" required>
+        </div>
+
+        <div>
+          <label class="block mb-1 font-medium">Email</label>
+          <input type="email" class="w-full border rounded px-3 py-2 text-gray-900 dark:text-gray-100 bg-white dark:bg-gray-700 placeholder-gray-500 dark:placeholder-gray-400" placeholder="your@email.com" required>
+        </div>
+
+        <div>
+          <label class="block mb-1 font-medium">Delivery Address</label>
+          <textarea class="w-full border rounded px-3 py-2 text-gray-900 dark:text-gray-100 bg-white dark:bg-gray-700 placeholder-gray-500 dark:placeholder-gray-400" rows="3" placeholder="Street, City, District" required></textarea>
+        </div>
+
+        <div>
+          <label class="block mb-1 font-medium">Category</label>
+          <select id="categorySelect" class="w-full border rounded px-3 py-2 text-gray-900 dark:text-gray-100 bg-white dark:bg-gray-700 placeholder-gray-500 dark:placeholder-gray-400" required>
+            <option value="">-- Select Category --</option>
+            <option value="fruits">Fruits Only</option>
+            <option value="vegetables">Vegetables Only</option>
+            <option value="homemade">Homemade Only</option>
+            <option value="fruitveg">Fruits + Vegetables</option>
+            <option value="mixed">Mixed Box</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block mb-1 font-medium">Box</label>
+          <select id="boxSelect" class="w-full border rounded px-3 py-2 text-gray-900 dark:text-gray-100 bg-white dark:bg-gray-700 placeholder-gray-500 dark:placeholder-gray-400" required>
+            <option value="">-- Select Box --</option>
+          </select>
+        </div>
+
+        <button type="submit" class="w-full py-2 sm:py-3 bg-greenvine text-white rounded hover:bg-green-700">
+          Submit Subscription Request
+        </button>
+
+      </form>
+    </section>
+
+    <footer class="footer-bg py-16 text-gray-700">
+      <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+
+        <!-- About / Brand Info -->
+        <div>
+          <h3 class="font-bold text-lg mb-4 text-gray-900">GreenVine Market</h3>
+          <p class="text-sm mb-4">
+            Your trusted destination for fresh, organic groceries delivered straight to your door. Supporting local farms and sustainable produce.
+          </p>
+          <div class="flex gap-3">
+            <a href="https://web.facebook.com/?_rdc=1&_rdr#"><img src="/images/facebook.png" alt="Facebook" class="w-6 h-6 hover:opacity-80"></a>
+            <a href="https://x.com/?lang=en"><img src="/images/twitter.png" alt="Twitter" class="w-6 h-6 hover:opacity-80"></a>
+            <a href="https://www.instagram.com/"><img src="/images/instagram.png" alt="Instagram" class="w-6 h-6 hover:opacity-80"></a>
+            <a href="https://www.linkedin.com/"><img src="/images/linkedin.png" alt="LinkedIn" class="w-6 h-6 hover:opacity-80"></a>
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h4 class="font-semibold mb-4 text-gray-900">Contact Info</h4>
+          <p class="text-sm mb-2">+94 77 123 4567</p>
+          <p class="text-sm mb-2">vidmajayani@greenvine.lk</p>
+          <p class="text-sm">No. 45, Green Street, Colombo, Sri Lanka</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-semibold mb-4 text-gray-900">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="./home.html" class="hover:text-orangevine">Home</a></li>
+            <li><a href="./products.html" class="hover:text-orangevine">Products</a></li>
+            <li><a href="./subscription.html" class="hover:text-orangevine">Subscription</a></li>
+            <li><a href="./about.html" class="hover:text-orangevine">About Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div>
+          <h4 class="font-semibold mb-4 text-gray-900">Newsletter</h4>
+          <p class="text-sm mb-3">Stay connected for updates, insights, and exclusive offers!</p>
+          <form class="flex flex-col gap-2">
+            <input type="email" placeholder="Your Email" class="px-3 py-2 rounded border text-sm w-full">
+            <button type="submit" class="btn-primary">Submit</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="mt-12 text-center text-xs text-gray-500">
+        &copy; <span id="year"></span> GreenVine Market — Created by Vidma Jayani | All Rights Reserved.
+      </div>
+    </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const darkBtn = document.getElementById('darkModeToggle');
+    if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+      darkBtn.setAttribute('aria-pressed', 'true');
+    }
+    darkBtn.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      const isDark = document.documentElement.classList.contains('dark');
+      localStorage.theme = isDark ? 'dark' : 'light';
+      darkBtn.setAttribute('aria-pressed', String(isDark));
+    });
+    const mobileBtn = document.getElementById('mobileNavBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    mobileBtn.addEventListener('click', () => {
+      mobileNav.classList.toggle('hidden');
+    });
+
+    // Dynamic box options
+    const categorySelect = document.getElementById('categorySelect');
+    const boxSelect = document.getElementById('boxSelect');
+
+    const boxOptions = {
+      fruits: ["Small Fruit Box - LKR 2500", "Medium Fruit Box - LKR 4000", "Large Fruit Box - LKR 5500"],
+      vegetables: ["Small Veg Box - LKR 2000", "Medium Veg Box - LKR 3500", "Large Veg Box - LKR 5000"],
+      homemade: ["Small Homemade Box - LKR 2200", "Medium Homemade Box - LKR 3800", "Large Homemade Box - LKR 5500"],
+      fruitveg: ["Small Fruit+Veg Box - LKR 2800", "Medium Fruit+Veg Box - LKR 4200", "Large Fruit+Veg Box - LKR 6000"],
+      mixed: ["Small Mixed Box - LKR 2200", "Medium Mixed Box - LKR 3500", "Large Mixed Box - LKR 5200"]
+    };
+
+    categorySelect.addEventListener('change', () => {
+      const category = categorySelect.value;
+      boxSelect.innerHTML = "<option value=''>-- Select Box --</option>";
+      if (boxOptions[category]) {
+        boxOptions[category].forEach(box => {
+          const opt = document.createElement('option');
+          opt.value = box;
+          opt.textContent = box;
+          boxSelect.appendChild(opt);
+        });
+      }
+    });
+  </script>
+  <script src="./main.js"></script>
+</body>
+</html>

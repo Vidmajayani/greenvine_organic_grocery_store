@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Learn more about GreenVine Market — our story, eco-friendly practices, responsible sourcing, and sustainability values.">
+  <title>GreenVine Market — About Us</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body class="bg-[var(--bg)] text-[var(--text)] transition-colors duration-300">
+
+  <!-- Header -->
+  <header class="bg-white dark:bg-gray-900/80 backdrop-blur-sm shadow-sm relative z-10">
+    <div class="max-w-screen-xl mx-auto w-full px-4 sm:px-6 py-4 flex items-center justify-between">
+      
+      <!-- Left: Logo + Store Name -->
+      <div class="flex items-center space-x-2">
+        <a href="./home.html" class="flex items-center space-x-2">
+          <img src="/images/logo.png" alt="GreenVine Logo" class="h-10 w-auto">
+          <span class="text-lg font-heading font-bold text-orangevine whitespace-nowrap">
+            GreenVine Market
+          </span>
+        </a>
+      </div>
+
+      <!-- Center: Navigation (Desktop only) -->
+      <nav class="hidden md:flex gap-6 text-sm font-medium">
+        <a href="./home.html" class="hover:underline">Home</a>
+        <a href="./products.html" class="hover:underline">Products</a>
+        <a href="./subscription.html" class="hover:underline">Subscription</a>
+        <a href="./about.html" class="hover:underline">About</a>
+      </nav>
+
+      <!-- Right: Dark Toggle + Mobile Menu -->
+      <div class="flex items-center gap-3">
+        <!-- Mobile menu button (only visible on mobile) -->
+        <button id="mobileNavBtn" class="md:hidden p-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800" aria-label="Open menu">
+          ☰
+        </button>
+
+        <!-- Dark Mode toggle -->
+        <button id="darkModeToggle" class="px-3 py-1 rounded border border-gray-800 dark:border-white text-sm transition" aria-pressed="false">
+          Dark
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav (Dropdown) -->
+    <div id="mobileNav" class="md:hidden hidden border-t border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900/95">
+      <div class="px-6 py-3 flex flex-col gap-2">
+        <a href="./home.html" class="block py-2">Home</a>
+        <a href="./products.html" class="block py-2">Products</a>
+        <a href="./subscription.html" class="block py-2">Subscription</a>
+        <a href="./about.html" class="block py-2">About</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative">
+    <img src="/images/about-hero.jpg" 
+         alt="GreenVine farmers and fresh organic produce"
+         class="w-full h-[60vh] object-cover" />
+    <div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-center px-6">
+      <h1 class="text-4xl md:text-5xl font-extrabold text-white mb-4">About GreenVine Market</h1>
+      <p class="font-bold text-lg md:text-xl text-gray-200 max-w-2xl">
+        GreenVine Market is a family-run organic grocery store in Sri Lanka, built on a love for good food and sustainable living. We're dedicated to sourcing locally, supporting small farmers, and giving our community access to fresh, eco-friendly produce every day.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTENT GRID -->
+  <!-- CONTENT GRID -->
+  <main class="container mx-auto px py-16 space-y-16">
+
+    <!-- OUR STORY -->
+    <section>
+      <h2 class="text-3xl font-bold text-center mb-12">Our Story</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+
+        <!-- Local Roots -->
+        <div class="card text-center p-2 sm:p-4">
+          <img src="/images/about-our-story.png" alt="Our Story" class="mx-auto w-full h-48 sm:h-56 object-cover mb-3 sm:mb-4 rounded-lg">
+          <h3 class="text-lg sm:text-xl font-semibold mb-1 sm:mb-2">Roots in Bath</h3>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300">
+            GreenVine Market began as a small family-run grocery store in Sri Lanka. Our founders wanted to give the local community easy access to fresh, affordable, and truly organic food. What started as a neighborhood shop has grown into a trusted space where families come together to share a love of healthy living and sustainable choices.
+          </p>
+        </div>
+
+        <!-- Community Focus -->
+        <div class="card text-center p-2 sm:p-4">
+          <img src="/images/about-community.png" alt="Community values" class="mx-auto w-full h-48 sm:h-56 object-cover mb-3 sm:mb-4 rounded-lg">
+          <h3 class="text-lg sm:text-xl font-semibold mb-1 sm:mb-2">Serving Our Community</h3>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300">
+            We believe that organic food should be accessible to everyone, not just a luxury. That’s why we keep our prices fair, support local producers, and reinvest in community programs. From weekly produce boxes to local food fairs, we work to make organic living simple, affordable, and welcoming to all.
+          </p>
+        </div>
+
+        <!-- Why Organic -->
+        <div class="card text-center p-2 sm:p-4">
+          <img src="/images/about-organic-farm.png" alt="Organic produce" class="mx-auto w-full h-48 sm:h-56 object-cover mb-3 sm:mb-4 rounded-lg">
+          <h3 class="text-lg sm:text-xl font-semibold mb-1 sm:mb-2">Why Organic Matters</h3>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300">
+            Organic farming avoids harmful pesticides and artificial chemicals, producing food that is cleaner, safer, and better for the environment. By choosing organic, our customers are supporting healthier soils, stronger biodiversity, and farmers who care for the land as much as they care for their harvest.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ECO-FRIENDLY PRACTICES -->
+    <section>
+      <h2 class="text-3xl font-bold text-center mb-12">Eco-Friendly Practices</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+
+        <!-- Low Waste Store -->
+        <div class="card text-center p-2 sm:p-4">
+          <img src="/images/about-zero-waste.png" alt="Zero Waste shop" class="w-full h-48 sm:h-56 object-cover mb-3 sm:mb-4 rounded-lg">
+          <h3 class="text-lg sm:text-xl font-semibold mb-1 sm:mb-2">Low Waste Store</h3>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300">
+            At GreenVine, we work hard to cut down on waste. Customers are encouraged to bring their own bags and containers, and we’ve switched to recyclable and compostable packaging. By reducing single-use plastics and encouraging reusable options, we aim to keep our community and planet clean.
+          </p>
+        </div>
+
+        <!-- Sustainable Deliveries -->
+        <div class="card text-center p-2 sm:p-4">
+          <img src="/images/about-delivery.png" alt="Eco-friendly delivery" class="w-full h-48 sm:h-56 object-cover mb-3 sm:mb-4 rounded-lg">
+          <h3 class="text-lg sm:text-xl font-semibold mb-1 sm:mb-2">Sustainable Deliveries</h3>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300">
+            Our subscription boxes are delivered with care using eco-conscious methods. We prioritize short-distance transport, group deliveries to reduce emissions, and are working towards electric vehicles for our fleet. This way, your groceries arrive fresh without costing the earth.
+          </p>
+        </div>
+
+        <!-- In-Store Green Choices -->
+        <div class="card text-center p-2 sm:p-4">
+          <img src="/images/about-store.png" alt="Eco-friendly shop interior" class="w-full h-48 sm:h-56 object-cover mb-3 sm:mb-4 rounded-lg">
+          <h3 class="text-lg sm:text-xl font-semibold mb-1 sm:mb-2">Green In-Store Choices</h3>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300">
+            Our shop is designed with sustainability in mind — energy-efficient lighting, water-saving practices, and compost bins for food scraps. Every choice, from how we stock shelves to how we power the store, is made with the environment in mind.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- RESPONSIBLE SOURCING -->
+    <section>
+      <h2 class="text-3xl font-bold text-center mb-12">Responsible Sourcing</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+
+        <!-- Local Farmers -->
+        <div class="card text-center p-2 sm:p-4">
+          <img src="/images/about-local-farmers.jpg" alt="Local farmers in Bath" class="w-full h-48 sm:h-56 object-cover mb-3 sm:mb-4 rounded-lg">
+          <h3 class="text-lg sm:text-xl font-semibold mb-1 sm:mb-2">Local Farmers First</h3>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300">
+            We partner with small-scale farmers and growers from across Sri Lanka. By sourcing locally, we reduce transport distances, support village-based family farms, and help strengthen rural livelihoods. Every product we bring to you carries the story of our farmers' dedication, tradition, and care for the land.
+          </p>
+        </div>
+
+        <!-- Seasonal Produce -->
+        <div class="card text-center p-2 sm:p-4">
+          <img src="/images/about-seasonal.png" alt="Seasonal vegetables" class="w-full h-48 sm:h-56 object-cover mb-3 sm:mb-4 rounded-lg">
+          <h3 class="text-lg sm:text-xl font-semibold mb-1 sm:mb-2">Seasonal & Fresh</h3>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300">
+            Our produce reflects the rhythms of nature. By choosing seasonal fruits and vegetables, we avoid energy-heavy imports and guarantee fresher taste. Seasonal eating is not just healthier for our customers — it’s healthier for the planet too.
+          </p>
+        </div>
+
+        <!-- Fair Partnerships -->
+        <div class="card text-center p-2 sm:p-4">
+          <img src="/images/about-fairtrade.png" alt="Fair trade products" class="w-full h-48 sm:h-56 object-cover mb-3 sm:mb-4 rounded-lg">
+          <h3 class="text-lg sm:text-xl font-semibold mb-1 sm:mb-2">Fair Partnerships</h3>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300">
+            For products that cannot be grown locally, such as coffee and cocoa, we carefully select fair-trade certified suppliers. This ensures farmers around the world are paid fairly, work safely, and use methods that protect their environment.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FUTURE GOALS -->
+    <section>
+      <h2 class="text-3xl font-bold text-center mb-12">Looking Ahead</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+
+        <!-- Reduce Plastics -->
+        <div class="card text-center p-2 sm:p-4">
+          <img src="/images/about-plastic-free.png" alt="Plastic-free initiatives" class="w-full h-48 sm:h-56 object-cover mb-3 sm:mb-4 rounded-lg">
+          <h3 class="text-lg sm:text-xl font-semibold mb-1 sm:mb-2">Less Plastic, More Reuse</h3>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300">
+            Our goal is to continue reducing single-use plastic by expanding refill stations for grains, nuts, and cleaning products. We want every customer to have simple, affordable options for going plastic-free in their daily lives.
+          </p>
+        </div>
+
+        <!-- Growing Local Partnerships -->
+        <div class="card text-center p-2 sm:p-4">
+          <img src="/images/about-grow-farmers.png" alt="Local partnerships" class="w-full h-48 sm:h-56 object-cover mb-3 sm:mb-4 rounded-lg">
+          <h3 class="text-lg sm:text-xl font-semibold mb-1 sm:mb-2">More Local Farmers</h3>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300">
+            By 2027, we aim to double our partnerships with small-scale farmers across Sri Lanka. This will bring our customers a greater variety of fresh produce while helping farming families thrive and continue practicing sustainable and traditional agriculture.
+          </p>
+        </div>
+
+        <!-- Expanding Subscriptions -->
+        <div class="card text-center p-2 sm:p-4">
+          <img src="/images/box.png" alt="Weekly subscription boxes" class="w-full h-48 sm:h-56 object-cover mb-3 sm:mb-4 rounded-lg">
+          <h3 class="text-lg sm:text-xl font-semibold mb-1 sm:mb-2">Bigger Subscription Boxes</h3>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300">
+            We plan to expand our weekly organic produce box service to reach more households in Sri Lanka. By making it easier for busy families to eat organic, we hope to grow a healthier community while keeping farming practices sustainable.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+    <footer class="footer-bg py-16 text-gray-700">
+      <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+
+        <!-- About / Brand Info -->
+        <div>
+          <h3 class="font-bold text-lg mb-4 text-gray-900">GreenVine Market</h3>
+          <p class="text-sm mb-4">
+            Your trusted destination for fresh, organic groceries delivered straight to your door. Supporting local farms and sustainable produce.
+          </p>
+          <div class="flex gap-3">
+            <a href="https://web.facebook.com/?_rdc=1&_rdr#"><img src="/images/facebook.png" alt="Facebook" class="w-6 h-6 hover:opacity-80"></a>
+            <a href="https://x.com/?lang=en"><img src="/images/twitter.png" alt="Twitter" class="w-6 h-6 hover:opacity-80"></a>
+            <a href="https://www.instagram.com/"><img src="/images/instagram.png" alt="Instagram" class="w-6 h-6 hover:opacity-80"></a>
+            <a href="https://www.linkedin.com/"><img src="/images/linkedin.png" alt="LinkedIn" class="w-6 h-6 hover:opacity-80"></a>
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h4 class="font-semibold mb-4 text-gray-900">Contact Info</h4>
+          <p class="text-sm mb-2">+94 77 123 4567</p>
+          <p class="text-sm mb-2">vidmajayani@greenvine.lk</p>
+          <p class="text-sm">No. 45, Green Street, Colombo, Sri Lanka</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-semibold mb-4 text-gray-900">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="./home.html" class="hover:text-orangevine">Home</a></li>
+            <li><a href="./products.html" class="hover:text-orangevine">Products</a></li>
+            <li><a href="./subscription.html" class="hover:text-orangevine">Subscription</a></li>
+            <li><a href="./about.html" class="hover:text-orangevine">About Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div>
+          <h4 class="font-semibold mb-4 text-gray-900">Newsletter</h4>
+          <p class="text-sm mb-3">Stay connected for updates, insights, and exclusive offers!</p>
+          <form class="flex flex-col gap-2">
+            <input type="email" placeholder="Your Email" class="px-3 py-2 rounded border text-sm w-full">
+            <button type="submit" class="btn-primary">Submit</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="mt-12 text-center text-xs text-gray-500">
+        &copy; <span id="year"></span> GreenVine Market — Created by Vidma Jayani | All Rights Reserved.
+      </div>
+    </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const darkBtn = document.getElementById('darkModeToggle');
+    if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+      darkBtn.setAttribute('aria-pressed', 'true');
+    }
+    darkBtn.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      const isDark = document.documentElement.classList.contains('dark');
+      localStorage.theme = isDark ? 'dark' : 'light';
+      darkBtn.setAttribute('aria-pressed', String(isDark));
+    });
+    const mobileBtn = document.getElementById('mobileNavBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    mobileBtn.addEventListener('click', () => {
+      mobileNav.classList.toggle('hidden');
+    });
+  </script>
+  
+  <script src="./main.js"></script>
+</body>
+</html>

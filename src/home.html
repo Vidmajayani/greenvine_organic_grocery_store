@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="GreenVine Market offers 100% organic, locally-sourced groceries and weekly produce boxes in Bath.">
+    <title>GreenVine Market — Home</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body class="bg-[var(--bg)] text-[var(--text)] transition-colors duration-300">
+  
+  <!-- Header -->
+  <header class="bg-white dark:bg-gray-900/80 backdrop-blur-sm shadow-sm relative z-10">
+    <div class="max-w-screen-xl mx-auto w-full px-4 sm:px-6 py-4 flex items-center justify-between">
+      
+      <!-- Left: Logo + Store Name -->
+      <div class="flex items-center space-x-2">
+        <a href="./home.html" class="flex items-center space-x-2">
+          <img src="/images/logo.png" alt="GreenVine Logo" class="h-10 w-auto">
+          <span class="text-lg font-heading font-bold text-orangevine whitespace-nowrap">
+            GreenVine Market
+          </span>
+        </a>
+      </div>
+
+      <!-- Center: Navigation (Desktop only) -->
+      <nav class="hidden md:flex gap-6 text-sm font-medium">
+        <a href="./home.html" class="hover:underline">Home</a>
+        <a href="./products.html" class="hover:underline">Products</a>
+        <a href="./subscription.html" class="hover:underline">Subscription</a>
+        <a href="./about.html" class="hover:underline">About</a>
+      </nav>
+
+      <!-- Right: Dark Toggle + Mobile Menu -->
+      <div class="flex items-center gap-3">
+        <!-- Mobile menu button (only visible on mobile) -->
+        <button id="mobileNavBtn" class="md:hidden p-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800" aria-label="Open menu">
+          ☰
+        </button>
+
+        <!-- Dark Mode toggle -->
+        <button id="darkModeToggle" class="px-3 py-1 rounded border border-gray-800 dark:border-white text-sm transition" aria-pressed="false">
+          Dark
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav (Dropdown) -->
+    <div id="mobileNav" class="md:hidden hidden border-t border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900/95">
+      <div class="px-6 py-3 flex flex-col gap-2">
+        <a href="./home.html" class="block py-2">Home</a>
+        <a href="./products.html" class="block py-2">Products</a>
+        <a href="./subscription.html" class="block py-2">Subscription</a>
+        <a href="./about.html" class="block py-2">About</a>
+      </div>
+    </div>
+  </header>
+
+    <!-- HERO -->
+    <main>
+      <section class="relative">
+        <!-- Hero image -->
+        <img src="/images/bg_home.png" 
+             alt="Fresh organic groceries"
+             class="w-full h-[70vh] sm:h-[90vh] object-cover" />
+
+        <!-- Dark overlay -->
+        <div class="absolute inset-0 bg-black/30"></div>
+
+        <!-- Content on image -->
+        <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
+          <h1 class="animate-fade-in delay-50 text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 dark:text-white mb-4">
+          100% Organic
+          </h1>
+
+          <p class="animate-fade-in delay-50 text-2xl md:text-3xl font-semibold text-gray-800 dark:text-gray-200 mb-3">
+            Your Trusted Grocery Partner
+          </p>
+
+          <p class="animate-fade-in delay-50 text-lg md:text-xl text-gray-700 dark:text-gray-300 mb-8 max-w-2xl">
+            Fresh products from local farms, sustainable sourcing and seasonal produce — all thoughtfully packed for you.
+          </p>
+
+          <!-- CTA -->
+          <a href="./subscription.html" class="btn-primary animate-fade-in delay-50">
+             Explore Subscriptions
+          </a>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section class="container mx-auto px-3 sm:px-6 py-14">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 justify-items-center">
+          <div class="card text-center">
+            <img src="/images/organic.png" alt="Organic produce" class="mx-auto w-44 h-44 sm:w-52 sm:h-52 object-contain mb-4">
+            <h3 class="font-semibold text-xl mb-2">100% Organic</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">
+              Certified, chemical-free produce from trusted growers.
+            </p>
+          </div>
+
+          <div class="card text-center">
+            <img src="/images/local.jpg" alt="Local and sustainable" class="mx-auto w-44 h-44 sm:w-52 sm:h-52 object-contain mb-4">
+            <h3 class="font-semibold text-xl mb-2">Local & Sustainable</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">
+              Supporting local farms and reducing food miles.
+            </p>
+          </div>
+
+          <div class="card text-center">
+            <img src="/images/box.png" alt="Weekly produce boxes" class="mx-auto w-44 h-44 sm:w-52 sm:h-52 object-contain mb-4">
+            <h3 class="font-semibold text-xl mb-2">Weekly Boxes</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">
+              Fresh seasonal selections curated for convenience.
+            </p>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- Featured Products -->
+      <!-- Product Categories -->
+      <section id="categories" class="container mx-auto px-3 sm:px-6 py-14">
+        <h2 class="text-3xl font-bold text-center mb-10">Our Organic Range</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 justify-items-center">
+            <!-- Fruits -->
+            <div class="card text-center">
+              <img src="/images/fruits.png" alt="Fruits" class="mx-auto w-44 h-44 sm:w-52 sm:h-52 object-contain mb-4">
+              <h3 class="text-xl font-semibold mb-2">Fruits</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+                Fresh, juicy and 100% organic fruits straight from local orchards.
+              </p>
+              <a href="./products.html#fruits" class="btn-primary">See More</a>
+            </div>
+
+            <!-- Vegetables -->
+            <div class="card text-center">
+              <img src="/images/vegetables.png" alt="Vegetables" class="mx-auto w-44 h-44 sm:w-52 sm:h-52 object-contain mb-4">
+              <h3 class="text-xl font-semibold mb-2">Vegetables</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+                Crisp, fresh, and sustainably grown seasonal vegetables.
+              </p>
+              <a href="./products.html#vegetables" class="btn-primary">See More</a>
+            </div>
+
+            <!-- Homemade Goods -->
+            <div class="card text-center">
+              <img src="/images/homemade.png" alt="Homemade goods" class="mx-auto w-44 h-44 sm:w-52 sm:h-52 object-contain mb-4">
+              <h3 class="text-xl font-semibold mb-2">Homemade Goods</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+                Local dairy, Organic honey, jams, and other artisanal homemade products.
+              </p>
+              <a href="./products.html#homemade" class="btn-primary">See More</a>
+            </div>
+          </div>
+      </section>
+
+
+      <!-- Subscription Banner Card -->
+      <section id="subscription" class="flex justify-center py-16">
+        <div class="subscription-card max-w-xl w-full p-8 rounded-lg border text-center">
+          <h2 class="text-3xl font-bold mb-4">Join Our Weekly Organic Box</h2>
+          <p class="text-lg mb-6 text-gray-700 dark:text-gray-300">
+            Seasonal produce delivered straight to your door — fresh, sustainable, and hassle-free.
+          </p>
+          <a href="./subscription.html" class="btn-primary">Subscribe Now</a>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="container mx-auto px-6 py-14">
+        <h2 class="text-3xl font-bold text-center mb-10">What Our Customers Say</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="testimonial-card">
+              <p class="italic mb-3">"The freshest produce I've ever had — and I love knowing it's all local!"</p>
+              <div class="flex flex-col items-center">
+                <img src="/images/sarah.png" alt="Sarah L." class="testimonial-img">
+                <p class="font-semibold">- Sarah L.</p>
+                <p class="text-yellow-500 text-lg">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <p class="italic mb-3">"The weekly box subscription makes healthy eating so easy."</p>
+              <div class="flex flex-col items-center">
+                <img src="/images/james.png" alt="James P." class="testimonial-img">
+                <p class="font-semibold">- James P.</p>
+                <p class="text-yellow-500 text-lg">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <p class="italic mb-3">"Their eco-friendly approach and amazing quality make GreenVine my go-to."</p>
+              <div class="flex flex-col items-center">
+                <img src="/images/emma.png" alt="Emma T." class="testimonial-img">
+                <p class="font-semibold">- Emma T.</p>
+                <p class="text-yellow-500 text-lg">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+              </div>
+            </div>
+          </div>
+      </section>
+    </main>
+
+
+    <footer class="footer-bg py-16 text-gray-700">
+      <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+
+        <!-- About / Brand Info -->
+        <div>
+          <h3 class="font-bold text-lg mb-4 text-gray-900">GreenVine Market</h3>
+          <p class="text-sm mb-4">
+            Your trusted destination for fresh, organic groceries delivered straight to your door. Supporting local farms and sustainable produce.
+          </p>
+          <div class="flex gap-3">
+            <a href="https://web.facebook.com/?_rdc=1&_rdr#"><img src="/images/facebook.png" alt="Facebook" class="w-6 h-6 hover:opacity-80"></a>
+            <a href="https://x.com/?lang=en"><img src="/images/twitter.png" alt="Twitter" class="w-6 h-6 hover:opacity-80"></a>
+            <a href="https://www.instagram.com/"><img src="/images/instagram.png" alt="Instagram" class="w-6 h-6 hover:opacity-80"></a>
+            <a href="https://www.linkedin.com/"><img src="/images/linkedin.png" alt="LinkedIn" class="w-6 h-6 hover:opacity-80"></a>
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h4 class="font-semibold mb-4 text-gray-900">Contact Info</h4>
+          <p class="text-sm mb-2">+94 77 123 4567</p>
+          <p class="text-sm mb-2">vidmajayani@greenvine.lk</p>
+          <p class="text-sm">No. 45, Green Street, Colombo, Sri Lanka</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-semibold mb-4 text-gray-900">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="./home.html" class="hover:text-orangevine">Home</a></li>
+            <li><a href="./products.html" class="hover:text-orangevine">Products</a></li>
+            <li><a href="./subscription.html" class="hover:text-orangevine">Subscription</a></li>
+            <li><a href="./about.html" class="hover:text-orangevine">About Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div>
+          <h4 class="font-semibold mb-4 text-gray-900">Newsletter</h4>
+          <p class="text-sm mb-3">Stay connected for updates, insights, and exclusive offers!</p>
+          <form class="flex flex-col gap-2">
+            <input type="email" placeholder="Your Email" class="px-3 py-2 rounded border text-sm w-full">
+            <button type="submit" class="btn-primary">Submit</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="mt-12 text-center text-xs text-gray-500">
+        &copy; <span id="year"></span> GreenVine Market —  Created by VidmaJayani | All Rights Reserved.
+      </div>
+    </footer>
+
+
+    <!-- Scripts -->
+    <script>
+      // year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // dark mode
+      const darkBtn = document.getElementById('darkModeToggle');
+      if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+        darkBtn.setAttribute('aria-pressed', 'true');
+      }
+      darkBtn.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+        const isDark = document.documentElement.classList.contains('dark');
+        localStorage.theme = isDark ? 'dark' : 'light';
+        darkBtn.setAttribute('aria-pressed', String(isDark));
+      });
+
+      // mobile nav
+      const mobileBtn = document.getElementById('mobileNavBtn');
+      const mobileNav = document.getElementById('mobileNav');
+      mobileBtn.addEventListener('click', () => {
+        mobileNav.classList.toggle('hidden');
+      });
+    </script>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

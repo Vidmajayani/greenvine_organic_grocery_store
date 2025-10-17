@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Browse organic fruits, vegetables, and homemade goods at GreenVine Market. Fresh, local, and sustainable.">
+    <title>GreenVine Market — Products</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body class="bg-[var(--bg)] text-[var(--text)] transition-colors duration-300">
+
+    <!-- Header -->
+    <header class="bg-white dark:bg-gray-900/80 backdrop-blur-sm shadow-sm relative z-10">
+      <div class="max-w-screen-xl mx-auto w-full px-4 sm:px-6 py-4 flex items-center justify-between">
+        
+        <!-- Left: Logo + Store Name -->
+        <div class="flex items-center space-x-2">
+          <a href="./home.html" class="flex items-center space-x-2">
+            <img src="/images/logo.png" alt="GreenVine Logo" class="h-10 w-auto">
+            <span class="text-lg font-heading font-bold text-orangevine whitespace-nowrap">
+              GreenVine Market
+            </span>
+          </a>
+        </div>
+
+        <!-- Center: Navigation (Desktop only) -->
+        <nav class="hidden md:flex gap-6 text-sm font-medium">
+          <a href="./home.html" class="hover:underline">Home</a>
+          <a href="./products.html" class="hover:underline">Products</a>
+          <a href="./subscription.html" class="hover:underline">Subscription</a>
+          <a href="./about.html" class="hover:underline">About</a>
+        </nav>
+
+        <!-- Right: Dark Toggle + Mobile Menu -->
+        <div class="flex items-center gap-3">
+          <!-- Mobile menu button (only visible on mobile) -->
+          <button id="mobileNavBtn" class="md:hidden p-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800" aria-label="Open menu">
+            ☰
+          </button>
+
+          <!-- Dark Mode toggle -->
+          <button id="darkModeToggle" class="px-3 py-1 rounded border border-gray-800 dark:border-white text-sm transition" aria-pressed="false">
+            Dark
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Nav (Dropdown) -->
+      <div id="mobileNav" class="md:hidden hidden border-t border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900/95">
+        <div class="px-6 py-3 flex flex-col gap-2">
+          <a href="./home.html" class="block py-2">Home</a>
+          <a href="./products.html" class="block py-2">Products</a>
+          <a href="./subscription.html" class="block py-2">Subscription</a>
+          <a href="./about.html" class="block py-2">About</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-14">
+
+      <!-- Fruits -->
+      <section id="fruits" class="mb-16">
+        <h2 class="text-3xl font-bold text-center mb-10">Organic Fruits</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-4 sm:px-6 md:px-8 max-w-6xl mx-auto">
+          <!-- Item 1 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/fruitsapple.png" alt="Apple" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Apple</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Sweet and crisp</p>
+            <p class="font-bold">Rs 600 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Item 2 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/fruitsbanana.png" alt="Banana" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Banana</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Ripe & creamy</p>
+            <p class="font-bold">Rs 220 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Item 3 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/fruitsmango.png" alt="Mango" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Mango</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Seasonal delight</p>
+            <p class="font-bold">Rs 800 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Item 4 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/fruitspapaya.png" alt="Papaya" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Papaya</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Soft and juicy</p>
+            <p class="font-bold">Rs 350 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Item 5 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/fruitspineapple.png" alt="Pineapple" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Pineapple</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Tangy & tropical</p>
+            <p class="font-bold">Rs 400 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Item 6 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/fruitsorange.png" alt="Orange" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Orange</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Fresh citrus</p>
+            <p class="font-bold">Rs 300 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Item 7 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/fruitsgrapes.png" alt="Grapes" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Grapes</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Sweet bunch</p>
+            <p class="font-bold">Rs 750 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Item 8 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/fruitsguava.png" alt="Guava" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Guava</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Fragrant & sweet</p>
+            <p class="font-bold">Rs 280 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Item 9 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/fruitswatermelon.png" alt="Watermelon" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Watermelon</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Refreshing slice</p>
+            <p class="font-bold">Rs 150 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Item 10 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/fruitsstrawberry.png" alt="Strawberry" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Strawberry</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Sweet & tart</p>
+            <p class="font-bold">Rs 1,200 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Item 11 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/fruitspear.png" alt="Pear" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Pear</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Juicy & firm</p>
+            <p class="font-bold">Rs 650 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Item 12 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/fruitspeach.png" alt="Peach" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Peach</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Soft & sweet</p>
+            <p class="font-bold">Rs 700 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Vegetables -->
+      <section id="vegetables" class="mb-16">
+        <h2 class="text-3xl font-bold text-center mb-10">Fresh Vegetables</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-4 sm:px-6 md:px-8 max-w-6xl mx-auto">
+          <!-- Veg 1 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/vegetablescarrot.png" alt="Carrot" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Carrot</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Crunchy root</p>
+            <p class="font-bold">Rs 200 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Veg 2 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/vegetablestomato.png" alt="Tomato" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Tomato</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Juicy red</p>
+            <p class="font-bold">Rs 250 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Veg 3 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/vegetablescucumber.png" alt="Cucumber" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Cucumber</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Cool & crisp</p>
+            <p class="font-bold">Rs 180 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Veg 4 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/vegetablesbrinjal.png" alt="Brinjal" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Brinjal</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Purple & tender</p>
+            <p class="font-bold">Rs 220 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Veg 5 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/vegetablespumpkin.png" alt="Pumpkin" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Pumpkin</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Sweet & hearty</p>
+            <p class="font-bold">Rs 150 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Veg 6 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/vegetablesbeans.png" alt="Beans" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Beans</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Green beans</p>
+            <p class="font-bold">Rs 300 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Veg 7 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/vegetablesspinach.png" alt="Spinach" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Spinach</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Leafy greens</p>
+            <p class="font-bold">Rs 350 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Veg 8 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/vegetablesonion.png" alt="Onion" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Onion</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Pungent bulb</p>
+            <p class="font-bold">Rs 200 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Veg 9 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/vegetablesgarlic.png" alt="Garlic" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Garlic</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Fragrant bulb</p>
+            <p class="font-bold">Rs 1,500 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Veg 10 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/vegetablescabbage.png" alt="Cabbage" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Cabbage</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Crunchy leaves</p>
+            <p class="font-bold">Rs 180 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Veg 11 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/vegetablespepper.png" alt="Pepper" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Pepper</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Spicy & fresh</p>
+            <p class="font-bold">Rs 900 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- Veg 12 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/vegetablescapsicum.png" alt="Capsicum" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Capsicum</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Sweet pepper</p>
+            <p class="font-bold">Rs 700 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Homemade Goods -->
+      <section id="homemade" class="mb-16">
+        <h2 class="text-3xl font-bold text-center mb-10">Homemade Goods</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-4 sm:px-6 md:px-8 max-w-6xl mx-auto">
+          <!-- Homemade 1 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/homemademilk.png" alt="Fresh Milk" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Fresh Milk</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Full cream milk</p>
+            <p class="font-bold">Rs 180 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- 2 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/homemadebutter.png" alt="Butter" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Butter</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Creamy spread</p>
+            <p class="font-bold">Rs 1,200 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- 3 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/homemadeeggs.png" alt="Eggs" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Free-Range Eggs</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Organic egg set</p>
+            <p class="font-bold">Rs 800 / dozen</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- 4 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/homemadehoney.png" alt="Honey" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Honey</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Raw & pure</p>
+            <p class="font-bold">Rs 1,500 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- 5 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/homemadejam.png" alt="Jam" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Fruit Jam</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Mixed berry jam</p>
+            <p class="font-bold">Rs 1,000 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- 6 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/homemadecurd.png" alt="Curd" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Curd</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Thick & creamy</p>
+            <p class="font-bold">Rs 400 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- 7 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/homemadecheese.png" alt="Cheese" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Cheese</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Natural cheese</p>
+            <p class="font-bold">Rs 1,800 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- 8 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/homemadeghee.png" alt="Ghee" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Ghee</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Clarified butter</p>
+            <p class="font-bold">Rs 1,500 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- 9 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/homemadepickle.png" alt="Pickle" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Homemade Pickle</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Spicy & tangy</p>
+            <p class="font-bold">Rs 800 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- 10 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/homemadecoconutoil.png" alt="Coconut Oil" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Cold-Pressed Oil</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Pure coconut oil</p>
+            <p class="font-bold">Rs 1,200 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- 11 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/homemadejaggery.png" alt="Jaggery" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Organic Jaggery</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Natural sweetness</p>
+            <p class="font-bold">Rs 400 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <!-- 12 -->
+          <div class="card text-center p-4 border rounded-lg">
+            <img src="/images/homemadechutney.png" alt="Chutney" class="mx-auto w-32 h-32 mb-4">
+            <h3 class="font-semibold">Fruit Chutney</h3>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Sweet & spicy chutney</p>
+            <p class="font-bold">Rs 950 / kg</p>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer-bg py-16 text-gray-700">
+      <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+
+        <!-- About / Brand Info -->
+        <div>
+          <h3 class="font-bold text-lg mb-4 text-gray-900">GreenVine Market</h3>
+          <p class="text-sm mb-4">
+            Your trusted destination for fresh, organic groceries delivered straight to your door. Supporting local farms and sustainable produce.
+          </p>
+          <div class="flex gap-3">
+            <a href="https://web.facebook.com/?_rdc=1&_rdr#"><img src="/images/facebook.png" alt="Facebook" class="w-6 h-6 hover:opacity-80"></a>
+            <a href="https://x.com/?lang=en"><img src="/images/twitter.png" alt="Twitter" class="w-6 h-6 hover:opacity-80"></a>
+            <a href="https://www.instagram.com/"><img src="/images/instagram.png" alt="Instagram" class="w-6 h-6 hover:opacity-80"></a>
+            <a href="https://www.linkedin.com/"><img src="/images/linkedin.png" alt="LinkedIn" class="w-6 h-6 hover:opacity-80"></a>
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h4 class="font-semibold mb-4 text-gray-900">Contact Info</h4>
+          <p class="text-sm mb-2">+94 77 123 4567</p>
+          <p class="text-sm mb-2">vidmajayani@greenvine.lk</p>
+          <p class="text-sm">No. 45, Green Street, Colombo, Sri Lanka</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-semibold mb-4 text-gray-900">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="./home.html" class="hover:text-orangevine">Home</a></li>
+            <li><a href="./products.html" class="hover:text-orangevine">Products</a></li>
+            <li><a href="./subscription.html" class="hover:text-orangevine">Subscription</a></li>
+            <li><a href="./about.html" class="hover:text-orangevine">About Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div>
+          <h4 class="font-semibold mb-4 text-gray-900">Newsletter</h4>
+          <p class="text-sm mb-3">Stay connected for updates, insights, and exclusive offers!</p>
+          <form class="flex flex-col gap-2">
+            <input type="email" placeholder="Your Email" class="px-3 py-2 rounded border text-sm w-full">
+            <button type="submit" class="btn-primary">Submit</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="mt-12 text-center text-xs text-gray-500">
+        &copy; <span id="year"></span> GreenVine Market — Created by Vidma Jayani | All Rights Reserved.
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      const darkBtn = document.getElementById('darkModeToggle');
+      if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+        darkBtn.setAttribute('aria-pressed', 'true');
+      }
+      darkBtn.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+        const isDark = document.documentElement.classList.contains('dark');
+        localStorage.theme = isDark ? 'dark' : 'light';
+        darkBtn.setAttribute('aria-pressed', String(isDark));
+      });
+
+      const mobileBtn = document.getElementById('mobileNavBtn');
+      const mobileNav = document.getElementById('mobileNav');
+      mobileBtn.addEventListener('click', () => {
+        mobileNav.classList.toggle('hidden');
+      });
+    </script>
+    <script src="./main.js"></script>
+  </body>
+</html>
